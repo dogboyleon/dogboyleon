@@ -5,7 +5,7 @@
 
  ㅤ. ㅤcall me either ada or milla!
  
- ㅤ. ㅤleon kennedy yume
+ ㅤ. ㅤleon kennedy / kenneth bostwick yume
  
   ㅤ. ㅤc+h ALWAYS! ,,, dnc ponies !? ^_^
 <p align="center">
